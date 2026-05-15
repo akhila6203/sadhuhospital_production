@@ -1,0 +1,378 @@
+/* =========================
+   GLOBAL
+========================= */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:Arial,sans-serif;
+  overflow-x:hidden;
+  background:#fff;
+}
+
+.container{
+  width:90%;
+  max-width:1300px;
+  margin:auto;
+}
+
+/* =========================
+   BANNER
+========================= */
+
+.service-banner{
+  position:relative;
+  height:220px;
+
+  background:
+  url("../images/service-banner.jpg")
+  center/cover no-repeat;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  overflow:hidden;
+
+  margin-top:95px;
+}
+
+.banner-overlay{
+  position:absolute;
+  inset:0;
+
+  background:
+  rgba(68, 67, 67, 0.6);
+}
+
+.banner-content{
+  position:relative;
+  z-index:2;
+
+  text-align:center;
+}
+
+.banner-content h1{
+  font-size:40px;
+  color:#fff;
+
+  margin-bottom:18px;
+
+  font-weight:700;
+}
+
+/* =========================
+   BREADCRUMB
+========================= */
+
+.breadcrumb{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  gap:10px;
+
+  flex-wrap:wrap;
+}
+
+.breadcrumb a,
+.breadcrumb span,
+.breadcrumb i{
+  color:#fff;
+  font-size:16px;
+}
+
+.breadcrumb a{
+  text-decoration:none;
+}
+
+.breadcrumb a:hover{
+  color:#f0b90b;
+}
+
+/* =========================
+   IMAGE
+========================= */
+
+.service-image-section{
+  padding-top:90px;
+}
+
+.service-main-image img{
+  width:100%;
+  height:550px;
+
+  object-fit:cover;
+
+  border-radius:24px;
+
+  box-shadow:
+  0 10px 35px rgba(0,0,0,0.08);
+}
+
+/* =========================
+   CONTENT
+========================= */
+
+.service-content-section{
+  padding:80px 0 100px;
+}
+
+.service-content{
+  max-width:1100px;
+  margin:auto;
+}
+
+.mini-title{
+  display:inline-block;
+
+  color:#2456d3;
+
+  font-size:16px;
+  font-weight:600;
+
+  margin-bottom:16px;
+}
+
+.service-content h2{
+  font-size:46px;
+
+  color:#11195b;
+
+  margin-bottom:28px;
+}
+
+.service-content p{
+  font-size:17px;
+  color:#666;
+
+  line-height:2;
+
+  margin-bottom:22px;
+}
+
+/* =========================
+   BENEFITS
+========================= */
+
+.benefits-section,
+.clinical-section{
+  margin-top:55px;
+}
+
+.benefits-section h3,
+.clinical-section h3{
+  font-size:34px;
+
+  color:#11195b;
+
+  margin-bottom:28px;
+}
+
+.benefits-section ul,
+.clinical-section ul{
+  list-style:none;
+}
+
+.benefits-section ul li,
+.clinical-section ul li{
+  position:relative;
+
+  padding-left:38px;
+
+  margin-bottom:22px;
+
+  font-size:17px;
+
+  color:#555;
+
+  line-height:1.9;
+}
+
+.benefits-section ul li::before,
+.clinical-section ul li::before{
+  content:"✓";
+
+  position:absolute;
+
+  left:0;
+  top:0;
+
+  color:#2456d3;
+
+  font-size:24px;
+
+  font-weight:700;
+}
+
+/* =========================
+   POST NAVIGATION
+========================= */
+
+.post-navigation{
+  padding-bottom:100px;
+}
+
+.post-nav-wrapper{
+  width:85%;
+  margin:auto;
+
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+
+  gap:24px;
+}
+
+.post-nav-card{
+  background:#fff;
+
+  border:1px solid #e8e8e8;
+
+  border-radius:18px;
+
+  padding:24px 28px;
+
+  text-decoration:none;
+
+  transition:0.3s;
+}
+
+.post-nav-card:hover{
+  transform:translateY(-5px);
+
+  border-color:#2456d3;
+
+  box-shadow:
+  0 10px 25px rgba(0,0,0,0.06);
+}
+
+.nav-top{
+  display:flex;
+  align-items:center;
+
+  gap:10px;
+
+  margin-bottom:14px;
+}
+
+.nav-top i{
+  color:#2456d3;
+  font-size:15px;
+}
+
+.nav-top span{
+  color:#2456d3;
+  font-size:14px;
+  font-weight:600;
+}
+
+.post-nav-card h4{
+  color:#11195b;
+
+  font-size:24px;
+
+  line-height:1.5;
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media(max-width:991px){
+
+  .banner-content h1{
+    font-size:42px;
+  }
+
+  .service-main-image img{
+    height:420px;
+  }
+
+  .service-content h2{
+    font-size:38px;
+  }
+
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:768px){
+
+  .service-banner{
+    height:300px;
+  }
+
+  .banner-content h1{
+    font-size:32px;
+  }
+
+  .breadcrumb a,
+  .breadcrumb span,
+  .breadcrumb i{
+    font-size:13px;
+  }
+
+  .service-image-section{
+    padding-top:70px;
+  }
+
+  .service-main-image img{
+    height:240px;
+    border-radius:18px;
+  }
+
+  .service-content-section{
+    padding:70px 0;
+  }
+
+  .service-content h2{
+    font-size:28px;
+  }
+
+  .service-content p{
+    font-size:14px;
+    line-height:1.9;
+  }
+
+  .benefits-section h3,
+  .clinical-section h3{
+    font-size:24px;
+  }
+
+  .benefits-section ul li,
+  .clinical-section ul li{
+    font-size:14px;
+    line-height:1.8;
+
+    padding-left:30px;
+  }
+
+  .benefits-section ul li::before,
+  .clinical-section ul li::before{
+    font-size:18px;
+  }
+
+  .post-navigation{
+    padding-bottom:70px;
+  }
+
+  .post-nav-wrapper{
+    width:100%;
+    grid-template-columns:1fr;
+  }
+
+  .post-nav-card{
+    padding:22px;
+  }
+
+  .post-nav-card h4{
+    font-size:20px;
+  }
+
+}

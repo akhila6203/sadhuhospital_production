@@ -1,0 +1,361 @@
+/* GLOBAL */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+body{
+  font-family:Arial,sans-serif;
+  overflow-x:hidden;
+  background:#fff;
+}
+.container{
+  width:90%;
+  max-width:1400px;
+  margin:auto;
+}
+/*  BANNER */
+.service-banner{
+  position:relative;
+  height:220px;
+  background:
+  url("../images/service-banner.jpg")
+  center/cover no-repeat;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+  margin-top:95px;
+}
+.banner-overlay{
+  position:absolute;
+  inset:0;
+  background:
+  linear-gradient(
+    rgba(133, 130, 130, 0.6),
+    rgba(0,0,0,0.60)
+  );
+}
+.banner-content{
+  position:relative;
+  z-index:2;
+  text-align:center;
+}
+.banner-content h1{
+  font-size:44px;
+  color:#fff;
+  margin-bottom:22px;
+  line-height:1.3;
+  font-weight:700;
+}
+.breadcrumb{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  flex-wrap:wrap;
+}
+.breadcrumb a,
+.breadcrumb span,
+.breadcrumb i{
+  color:#fff;
+  font-size:16px;
+}
+.breadcrumb a{
+  text-decoration:none;
+  transition:0.3s;
+}
+
+.breadcrumb a:hover{
+  color:#f0b90b;
+}
+
+/*SERVICE DETAILS*/
+.service-details{
+  padding:80px 0;
+}
+.service-wrapper{
+  display:flex;
+  align-items:flex-start;
+  gap:70px;
+}
+.service-image{
+  width:45%;
+  position:sticky;
+  top:120px;
+}
+.service-image img{
+  width:100%;
+  height:auto;
+  object-fit:contain;
+  border-radius:24px;
+  box-shadow:
+  0 10px 35px rgba(0,0,0,0.08);
+  display:block;
+}
+.service-content{
+  width:55%;
+}
+.mini-title{
+  display:inline-block;
+  color:#2456d3;
+  font-size:16px;
+  font-weight:600;
+  margin-bottom:18px;
+}
+.service-content h2{
+  font-size:38px;
+  color:#11195b;
+  line-height:1.3;
+  margin-bottom:30px;
+}
+.service-content p{
+  color:#666;
+  font-size:17px;
+  line-height:1.5;
+  margin-bottom:22px;
+}
+
+/*  BENEFITS SECTION */
+.laser-benefits{
+  padding:0 0 100px;
+}
+.laser-benefits-heading{
+  text-align:center;
+  margin-bottom:55px;
+}
+.laser-benefits-heading span{
+  display:inline-block;
+  color:#2456d3;
+  font-size:16px;
+  font-weight:700;
+  letter-spacing:1px;
+  margin-bottom:10px;
+  text-transform:uppercase;
+}
+.laser-benefits-heading h2{
+  font-size:34px;
+  color:#11195b;
+  margin-bottom:10px;
+  line-height:1.3;
+}
+.laser-benefits-heading p{
+  max-width:900px;
+  margin:auto;
+  color:#666;
+  line-height:1.9;
+  font-size:16px;
+}
+.laser-benefits-grid{
+  width:70%;
+  margin:auto;
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  column-gap:80px;
+  row-gap:22px;
+}
+.laser-benefit-item{
+  display:flex;
+  align-items:flex-start;
+  gap:14px;
+}
+.laser-benefit-item i{
+  color:#2456d3;
+  font-size:15px;
+  margin-top:7px;
+  flex-shrink:0;
+}
+
+.laser-benefit-item span{
+  color:#333;
+  line-height:1.5;
+  font-size:16px;
+  font-weight:500;
+}
+
+/* POST NAVIGATION */
+
+.post-navigation{
+  padding-bottom:100px;
+}
+
+.post-nav-wrapper{
+  width:85%;
+  margin:auto;
+
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+
+  gap:22px;
+}
+
+/* CARD */
+
+.post-nav-card{
+  border:1px solid #e9e9e9;
+
+  border-radius:18px;
+
+  padding:24px 26px;
+
+  text-decoration:none;
+
+  transition:0.3s;
+
+  background:#fff;
+}
+
+.post-nav-card:hover{
+  transform:translateY(-5px);
+
+  border-color:#2456d3;
+
+  box-shadow:
+  0 10px 25px rgba(0,0,0,0.06);
+}
+
+/* TOP */
+
+.nav-top{
+  display:flex;
+  align-items:center;
+  gap:10px;
+
+  margin-bottom:14px;
+}
+
+/* ARROW */
+
+.nav-top i{
+  color:#2456d3;
+  font-size:15px;
+}
+
+/* TEXT */
+
+.nav-top span{
+  color:#2456d3;
+  font-size:14px;
+  font-weight:600;
+}
+
+/* TITLE */
+
+.post-nav-card h4{
+  color:#11195b;
+  font-size:24px;
+  line-height:1.5;
+}
+/* =========================
+   TABLET
+========================= */
+
+@media(max-width:991px){
+
+  .service-wrapper{
+    flex-direction:column;
+  }
+
+  .service-image,
+  .service-content{
+    width:100%;
+  }
+
+  .service-image{
+    position:static;
+  }
+
+  .service-image img{
+    height:450px;
+  }
+
+  .banner-content h1{
+    font-size:42px;
+  }
+
+  .service-content h2{
+    font-size:38px;
+  }
+
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:768px){
+
+  .service-banner{
+    height:300px;
+  }
+
+  .banner-content h1{
+    font-size:32px;
+  }
+
+  .breadcrumb{
+    gap:8px;
+  }
+
+  .breadcrumb a,
+  .breadcrumb span,
+  .breadcrumb i{
+    font-size:13px;
+  }
+
+  .service-details{
+    padding:70px 0;
+  }
+
+  .service-wrapper{
+    gap:40px;
+  }
+
+  .service-image img{
+    height:280px;
+  }
+
+  .service-content h2{
+    font-size:28px;
+  }
+
+  .service-content p{
+    font-size:14px;
+    line-height:1.9;
+  }
+  .laser-benefits{
+    padding:0 0 70px;
+  }
+
+  .laser-benefits-heading{
+    margin-bottom:40px;
+  }
+
+  .laser-benefits-heading h2{
+    font-size:32px;
+  }
+
+  .laser-benefits-grid{
+    width:100%;
+    grid-template-columns:1fr;
+    row-gap:18px;
+  }
+
+  .laser-benefit-item span{
+    font-size:14px;
+  }
+
+  .post-nav-wrapper{
+    width:100%;
+    grid-template-columns:1fr;
+  }
+
+  .post-nav-card{
+    padding:20px;
+  }
+
+  .post-nav-card h4{
+    font-size:20px;
+  }
+
+}
